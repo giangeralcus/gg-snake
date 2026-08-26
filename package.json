@@ -1,0 +1,22 @@
+{
+  "name": "gg-snake",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "A polished, responsive Snake game for the browser.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "6.4.3",
+    "vitest": "3.2.7"
+  }
+}
