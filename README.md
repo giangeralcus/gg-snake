@@ -47,19 +47,11 @@ npm run build
 src/
   components/      React screens and Canvas renderer
   game/            Pure game engine, persistence, and unit tests
-public/assets/      Generated production game art
-docs/design/        Accepted visual concepts
+public/assets/     Brand mark and game sprite atlas
+docs/              Design spec and UI mockups
 ```
 
-The implementation uses HTML5 Canvas and `requestAnimationFrame`, while keeping collision, movement, scoring, and speed logic independent from the renderer. The design and game assets were generated specifically for this project and are committed with the source.
-
-## Research references
-
-- [MDN Canvas tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
-- [MDN requestAnimationFrame](https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame)
-- [MDN Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API)
-- [Cleanly separated Canvas Snake example](https://github.com/varshney-himanshu/snake-game-js)
-- [Responsive Snake controls and settings example](https://github.com/kyroskoh/snake-game)
+The implementation uses HTML5 Canvas and `requestAnimationFrame`, keeping collision, movement, scoring, and speed logic independent from the renderer.
 
 ## License
 

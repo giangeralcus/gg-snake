@@ -1,6 +1,4 @@
 node_modules/
 dist/
-output/
-.memory/
 *.local
 .DS_Store

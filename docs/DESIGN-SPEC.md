@@ -1,6 +1,6 @@
 # GG Snake Design Spec
 
-## Accepted concepts
+## Visual assets
 
 - Main menu: `docs/design/menu-concept.png`
 - Active gameplay: `docs/design/gameplay-concept.png`
@@ -27,22 +27,22 @@ Premium retro handheld-console UI with a modern editorial layout. The surface is
 | UI type | Monospace local system stack |
 | Motion | 140–220 ms controls; requestAnimationFrame game rendering |
 
-## Main-menu copy lock
+## Main-menu copy
 
-Allowed above-the-fold copy: `GG SNAKE`, `START`, `ABOUT`, `SETTINGS`, `EXIT`, `ARROWS / WASD MOVE`, and `SPACE PAUSE`.
+Above-the-fold copy: `GG SNAKE`, `START`, `ABOUT`, `SETTINGS`, `EXIT`, `ARROWS / WASD MOVE`, and `SPACE PAUSE`.
 
 ## States and behavior
 
-- **Menu:** START is the initial focus, the four requested actions remain keyboard-accessible, and the board preview uses the same generated sprite atlas as gameplay.
+- **Menu:** START takes initial focus, all four menu actions are keyboard-accessible, and the board preview shares the gameplay sprite atlas.
 - **Gameplay:** score, best score, effective speed, pause, keyboard controls, touch D-pad, pause overlay, and game-over actions.
 - **Settings:** starting speed levels 1–5, optional speed ramp every five berries, sound toggle, save, and back.
-- **About:** a short game description, rules, controls, local-storage disclosure, and the same `Gian` author credit used by gg-tetris.
+- **About:** game summary, rules, controls, local-storage note, and `Gian` author credit with repository link.
 - **Exit:** attempts to close the tab and shows a browser-safe fallback when automatic close is blocked.
 
-## Responsive continuation
+## Responsive layout
 
 Desktop uses menu/game content beside the board. Mobile stacks content, preserves the square board, and exposes a large touch D-pad below it.
 
-## Intentional implementation constraint
+## Typography
 
-The generated concepts use a custom display face that is not shipped as a licensed font asset. The implementation uses a condensed local-system stack while preserving hierarchy, weight, spacing, and code-native text.
+Concept mockups show a custom condensed display face; the app uses a local condensed system font stack so no external font files are shipped.
