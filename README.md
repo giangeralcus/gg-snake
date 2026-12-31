@@ -2,7 +2,7 @@
 
 A polished, responsive Snake game for the browser. It combines classic grid-based gameplay with a premium retro-handheld interface and works on desktop, tablet, and mobile.
 
-Author: **Gian** · [github.com/giangeralcus/gg-snake](https://github.com/giangeralcus/gg-snake)
+Made by **Gian Geralcus** · [github.com/giangeralcus/gg-snake](https://github.com/giangeralcus/gg-snake)
 
 **Live game:** https://giangeralcus.github.io/gg-snake/
 

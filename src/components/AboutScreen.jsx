@@ -36,8 +36,8 @@ export function AboutScreen({ onBack }) {
         </div>
 
         <div className="author-credit">
-          <span>AUTHOR</span>
-          <strong>Gian</strong>
+          <span>MADE BY</span>
+          <strong>Gian Geralcus</strong>
           <a
             href="https://github.com/giangeralcus/gg-snake"
             target="_blank"
