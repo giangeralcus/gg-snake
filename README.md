@@ -6,6 +6,8 @@ Author: **Gian** · [github.com/giangeralcus/gg-snake](https://github.com/giange
 
 **Live game:** https://giangeralcus.github.io/gg-snake/
 
+This game covers just the simple basics — feel free to fork it and continue developing it however you like.
+
 ## Features
 
 - Main menu with Start, About, Settings, and Exit flows
